@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Customer Login</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:
+    radial-gradient(circle at top left,#00ffff22,#0000 30%),
+    radial-gradient(circle at bottom right,#00ff9922,#0000 30%),
+    linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+    overflow:hidden;
+}
+
+/* CARD */
+.card{
+    width:380px;
+    padding:45px;
+    border-radius:30px;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(20px);
+    text-align:center;
+    color:white;
+    box-shadow:0 0 50px rgba(0,255,255,0.3);
+    animation:fadeIn 1s ease;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* TITLE */
+h2{
+    margin-bottom:30px;
+    font-size:38px;
+    background:linear-gradient(90deg,#00ffff,#00ff99);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+/* INPUT BOX */
+.input-box{
+    margin:18px 0;
+}
+
+.input-box input{
+    width:100%;
+    padding:14px;
+    border-radius:12px;
+    border:2px solid #00ffcc;
+    background:transparent;
+    color:white;
+    outline:none;
+    font-size:15px;
+}
+
+.input-box input:focus{
+    box-shadow:0 0 15px #00ffcc;
+}
+
+/* BUTTON */
+.btn{
+    width:100%;
+    margin-top:20px;
+    padding:14px;
+    border:none;
+    border-radius:14px;
+    background:linear-gradient(90deg,#00ffff,#00ff99);
+    color:black;
+    font-size:17px;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.4s;
+}
+
+.btn:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 20px #00ffff;
+}
+
+/* BACK LINK */
+.back{
+    display:block;
+    margin-top:20px;
+    color:#ccc;
+    text-decoration:none;
+    font-size:14px;
+}
+
+.back:hover{
+    color:white;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+    <h2>👤 Customer Login</h2>
+
+    <form action="clog" method="post">
+
+        <div class="input-box">
+            <input type="text"
+                   name="c_name"
+                   placeholder="Enter Username"
+                   required>
+        </div>
+
+        <div class="input-box">
+            <input type="password"
+                   name="c_pwd"
+                   placeholder="Enter Password"
+                   required>
+        </div>
+
+        <input type="submit"
+               value="Login"
+               class="btn">
+
+    </form>
+
+    <a href="index.html" class="back">
+        ⬅ Back To Home
+    </a>
+
+</div>
+
+</body>
+</html>

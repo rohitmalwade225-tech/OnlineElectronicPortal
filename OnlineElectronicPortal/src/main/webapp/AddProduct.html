@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Premium Add Product</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+/* 🔥 ANIMATED BACKGROUND */
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(-45deg,#0f2027,#203a43,#2c5364,#1c1c1c);
+    background-size:400% 400%;
+    animation:bgMove 10s ease infinite;
+}
+
+/* BACKGROUND ANIMATION */
+@keyframes bgMove{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+/* CARD */
+.card{
+    width:420px;
+    padding:40px;
+    border-radius:25px;
+    background:rgba(255,255,255,0.07);
+    backdrop-filter:blur(20px);
+    border:1px solid rgba(255,255,255,0.2);
+    box-shadow:0 0 30px rgba(0,255,255,0.3);
+}
+
+/* TITLE */
+.card h2{
+    text-align:center;
+    margin-bottom:25px;
+    font-weight:600;
+    letter-spacing:1px;
+    color:white;
+}
+
+/* INPUT GROUP */
+.input-group{
+    margin-bottom:20px;
+}
+
+/* LABEL (ALWAYS VISIBLE) */
+.input-group label{
+    display:block;
+    margin-bottom:6px;
+    color:cyan;
+    font-size:13px;
+    font-weight:500;
+}
+
+/* INPUT */
+.input-group input{
+    width:100%;
+    padding:12px;
+    border-radius:10px;
+    border:2px solid rgba(0,255,255,0.5);
+    background:rgba(0,0,0,0.4);
+    color:white;
+    outline:none;
+    transition:0.3s;
+}
+
+/* INPUT FOCUS */
+.input-group input:focus{
+    border-color:magenta;
+    box-shadow:0 0 10px magenta;
+}
+
+/* BUTTON */
+.btn{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:12px;
+    background:linear-gradient(90deg,cyan,magenta);
+    color:black;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.4s;
+    letter-spacing:1px;
+}
+
+/* BUTTON HOVER */
+.btn:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 20px cyan, 0 0 30px magenta;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <h2>Add Product</h2>
+
+    <form action="aps" method="post">
+
+        <div class="input-group">
+            <label>Product Code</label>
+            <input name="pcode" required>
+        </div>
+
+        <div class="input-group">
+            <label>Product Name</label>
+            <input name="pname" required>
+        </div>
+
+        <div class="input-group">
+            <label>Company</label>
+            <input name="pcompany" required>
+        </div>
+
+        <div class="input-group">
+            <label>Price</label>
+            <input name="pprice" required>
+        </div>
+
+        <div class="input-group">
+            <label>Quantity</label>
+            <input name="pqty" required>
+        </div>
+
+        <input type="submit" value="Add Product" class="btn">
+
+    </form>
+</div>
+
+</body>
+</html>
